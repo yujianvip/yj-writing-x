@@ -1,0 +1,482 @@
+{
+  "schema": "yj-image-delivery-profiles-2",
+  "updated_at": "2026-11-08",
+  "purpose": "平台可用的图片角色、上传容量和画布比例配置；出图数量由素材分析与各图实际信息价值决定，不设置平台统一最低张数。ratio_targets 是项目画布目标，除非明确标为官方固定比例，否则不是平台硬性比例。",
+  "sources": {
+    "presentation_matrix": "用户于 2026-11-08 提供的 15 平台封面/正文插图形态表",
+    "platform_policy_audit": "platform-policy-audit-2026-11-02.md；只使用一手公开资料，未公开规格保留为未知"
+  },
+  "platforms": {
+    "zhihu": {
+      "cover_mode": "standalone",
+      "inline_supported": true,
+      "media_item_limit": null,
+      "limit_status": "not_publicly_verified",
+      "ratio_targets": {
+        "cover": {
+          "ratio": "16:9",
+          "pixels": [
+            1200,
+            675
+          ],
+          "basis": "project_target"
+        },
+        "inline": {
+          "ratio": "16:9",
+          "pixels": [
+            1200,
+            675
+          ],
+          "basis": "project_target"
+        }
+      },
+      "official_ratio_note": "未核实知乎文章封面/正文图的固定比例；按项目画布目标制作。",
+      "cover_slots_per_post": 1,
+      "platform_cover_upload_max": null,
+      "cover_max_status": "not_publicly_verified",
+      "production_policy": "content_driven",
+      "supported_roles": [
+        "cover",
+        "inline"
+      ],
+      "cover_slot_count_note": "仅代表交付形态中的一个封面展示/选择位置，不代表平台媒体总上限；同一平台如要提供封面备选稿，可在内容价值支持且交付范围明确时多做候选图。"
+    },
+    "weibo": {
+      "cover_mode": "feed_attachment",
+      "lead_image_count": 1,
+      "inline_supported": false,
+      "media_item_limit": null,
+      "limit_status": "not_publicly_verified",
+      "ratio_targets": {
+        "attachment": {
+          "ratio": "1:1",
+          "pixels": [
+            1080,
+            1080
+          ],
+          "basis": "project_target"
+        }
+      },
+      "official_ratio_note": "普通图片微博无独立文章封面；单张/组图总量及固定比例未公开核实。方图为项目构图目标。",
+      "cover_slots_per_post": 0,
+      "platform_cover_upload_max": 0,
+      "cover_max_status": "no_independent_cover_slot",
+      "production_policy": "content_driven",
+      "supported_roles": [
+        "attachment"
+      ],
+      "cover_slot_count_note": "仅代表交付形态中的一个封面展示/选择位置，不代表平台媒体总上限；同一平台如要提供封面备选稿，可在内容价值支持且交付范围明确时多做候选图。"
+    },
+    "x": {
+      "cover_mode": "post_attachment",
+      "lead_image_count": 1,
+      "inline_supported": false,
+      "media_item_limit": 4,
+      "limit_status": "official_verified",
+      "ratio_targets": {
+        "attachment": {
+          "ratio": "16:9",
+          "pixels": [
+            1600,
+            900
+          ],
+          "basis": "project_target"
+        }
+      },
+      "official_ratio_note": "普通帖没有独立封面；官方常见照片展示比例为 2:1–3:4 范围，非单一固定比例。16:9 是项目易复用目标，附件总数不得超过 4。",
+      "cover_slots_per_post": 0,
+      "platform_cover_upload_max": 0,
+      "cover_max_status": "no_independent_cover_slot",
+      "production_policy": "content_driven",
+      "supported_roles": [
+        "attachment"
+      ],
+      "cover_slot_count_note": "仅代表交付形态中的一个封面展示/选择位置，不代表平台媒体总上限；同一平台如要提供封面备选稿，可在内容价值支持且交付范围明确时多做候选图。"
+    },
+    "xiaohongshu": {
+      "cover_mode": "gallery_cover",
+      "inline_supported": false,
+      "media_item_limit": null,
+      "limit_status": "ordinary_note_limit_not_publicly_verified",
+      "ratio_targets": {
+        "cover": {
+          "ratio": "3:4",
+          "pixels": [
+            1080,
+            1440
+          ],
+          "basis": "project_target"
+        },
+        "carousel": {
+          "ratio": "3:4",
+          "pixels": [
+            1080,
+            1440
+          ],
+          "basis": "project_target"
+        }
+      },
+      "official_ratio_note": "普通笔记未核实统一硬比例；3:4 官方建议只适用于已核实的商品笔记场景，本站用作编辑目标。普通笔记图片上限未知。",
+      "cover_slots_per_post": 1,
+      "platform_cover_upload_max": null,
+      "cover_max_status": "not_publicly_verified",
+      "production_policy": "content_driven",
+      "supported_roles": [
+        "cover",
+        "carousel"
+      ],
+      "cover_slot_count_note": "仅代表交付形态中的一个封面展示/选择位置，不代表平台媒体总上限；同一平台如要提供封面备选稿，可在内容价值支持且交付范围明确时多做候选图。"
+    },
+    "wechat-mp": {
+      "cover_mode": "standalone",
+      "inline_supported": true,
+      "media_item_limit": null,
+      "limit_status": "not_publicly_verified",
+      "ratio_targets": {
+        "cover": {
+          "ratio": "16:9",
+          "pixels": [
+            1200,
+            675
+          ],
+          "basis": "project_target"
+        },
+        "inline": {
+          "ratio": "16:9",
+          "pixels": [
+            1200,
+            675
+          ],
+          "basis": "project_target"
+        }
+      },
+      "official_ratio_note": "目标公众号封面接口比例和正文图规格未核实；16:9 是项目基础画布，若当次公众号后台显示固定比例，按后台覆盖并保留该次记录。",
+      "cover_slots_per_post": 1,
+      "platform_cover_upload_max": null,
+      "cover_max_status": "not_publicly_verified",
+      "production_policy": "content_driven",
+      "supported_roles": [
+        "cover",
+        "inline"
+      ],
+      "cover_slot_count_note": "仅代表交付形态中的一个封面展示/选择位置，不代表平台媒体总上限；同一平台如要提供封面备选稿，可在内容价值支持且交付范围明确时多做候选图。"
+    },
+    "baijiahao": {
+      "cover_mode": "standalone",
+      "inline_supported": true,
+      "media_item_limit": null,
+      "limit_status": "not_publicly_verified",
+      "ratio_targets": {
+        "cover": {
+          "ratio": "16:9",
+          "pixels": [
+            1600,
+            900
+          ],
+          "basis": "project_target"
+        },
+        "inline": {
+          "ratio": "16:9",
+          "pixels": [
+            1600,
+            900
+          ],
+          "basis": "project_target"
+        }
+      },
+      "official_ratio_note": "当前普通图文封面/正文图官方固定比例与单篇数量未公开核实；16:9 是项目画布目标。",
+      "cover_slots_per_post": 1,
+      "platform_cover_upload_max": null,
+      "cover_max_status": "not_publicly_verified",
+      "production_policy": "content_driven",
+      "supported_roles": [
+        "cover",
+        "inline"
+      ],
+      "cover_slot_count_note": "仅代表交付形态中的一个封面展示/选择位置，不代表平台媒体总上限；同一平台如要提供封面备选稿，可在内容价值支持且交付范围明确时多做候选图。"
+    },
+    "toutiao": {
+      "cover_mode": "standalone",
+      "inline_supported": true,
+      "media_item_limit": null,
+      "limit_status": "not_publicly_verified",
+      "ratio_targets": {
+        "cover": {
+          "ratio": "16:9",
+          "pixels": [
+            1600,
+            900
+          ],
+          "basis": "project_target"
+        },
+        "inline": {
+          "ratio": "16:9",
+          "pixels": [
+            1600,
+            900
+          ],
+          "basis": "project_target"
+        }
+      },
+      "official_ratio_note": "普通文章封面/正文图官方固定比例与单篇数量未公开核实；16:9 是项目画布目标。",
+      "cover_slots_per_post": 1,
+      "platform_cover_upload_max": null,
+      "cover_max_status": "not_publicly_verified",
+      "production_policy": "content_driven",
+      "supported_roles": [
+        "cover",
+        "inline"
+      ],
+      "cover_slot_count_note": "仅代表交付形态中的一个封面展示/选择位置，不代表平台媒体总上限；同一平台如要提供封面备选稿，可在内容价值支持且交付范围明确时多做候选图。"
+    },
+    "dayuhao": {
+      "cover_mode": "standalone",
+      "inline_supported": true,
+      "media_item_limit": null,
+      "limit_status": "not_publicly_verified",
+      "ratio_targets": {
+        "cover": {
+          "ratio": "16:9",
+          "pixels": [
+            1600,
+            900
+          ],
+          "basis": "project_target"
+        },
+        "inline": {
+          "ratio": "16:9",
+          "pixels": [
+            1600,
+            900
+          ],
+          "basis": "project_target"
+        }
+      },
+      "official_ratio_note": "官方推荐优质文章尽量配 3 张以上图属于质量建议，不是硬上限；固定比例与封面张数未公开核实。这项运营建议不转换成本项目固定出图数量。",
+      "cover_slots_per_post": 1,
+      "platform_cover_upload_max": null,
+      "cover_max_status": "not_publicly_verified",
+      "production_policy": "content_driven",
+      "supported_roles": [
+        "cover",
+        "inline"
+      ],
+      "cover_slot_count_note": "仅代表交付形态中的一个封面展示/选择位置，不代表平台媒体总上限；同一平台如要提供封面备选稿，可在内容价值支持且交付范围明确时多做候选图。"
+    },
+    "netease": {
+      "cover_mode": "standalone",
+      "inline_supported": true,
+      "media_item_limit": null,
+      "limit_status": "not_publicly_verified",
+      "ratio_targets": {
+        "cover": {
+          "ratio": "16:9",
+          "pixels": [
+            1600,
+            900
+          ],
+          "basis": "project_target"
+        },
+        "inline": {
+          "ratio": "16:9",
+          "pixels": [
+            1600,
+            900
+          ],
+          "basis": "project_target"
+        }
+      },
+      "official_ratio_note": "普通文章图片硬比例与数量未找到现行可访问官方规格；16:9 是项目画布目标。",
+      "cover_slots_per_post": 1,
+      "platform_cover_upload_max": null,
+      "cover_max_status": "not_publicly_verified",
+      "production_policy": "content_driven",
+      "supported_roles": [
+        "cover",
+        "inline"
+      ],
+      "cover_slot_count_note": "仅代表交付形态中的一个封面展示/选择位置，不代表平台媒体总上限；同一平台如要提供封面备选稿，可在内容价值支持且交付范围明确时多做候选图。"
+    },
+    "penguin": {
+      "cover_mode": "standalone",
+      "inline_supported": true,
+      "media_item_limit": null,
+      "limit_status": "not_publicly_verified",
+      "ratio_targets": {
+        "cover": {
+          "ratio": "16:9",
+          "pixels": [
+            1600,
+            900
+          ],
+          "basis": "project_target"
+        },
+        "inline": {
+          "ratio": "16:9",
+          "pixels": [
+            1600,
+            900
+          ],
+          "basis": "project_target"
+        }
+      },
+      "official_ratio_note": "当前普通文章封面/正文图固定比例与数量未公开核实；16:9 是项目画布目标。",
+      "cover_slots_per_post": 1,
+      "platform_cover_upload_max": null,
+      "cover_max_status": "not_publicly_verified",
+      "production_policy": "content_driven",
+      "supported_roles": [
+        "cover",
+        "inline"
+      ],
+      "cover_slot_count_note": "仅代表交付形态中的一个封面展示/选择位置，不代表平台媒体总上限；同一平台如要提供封面备选稿，可在内容价值支持且交付范围明确时多做候选图。"
+    },
+    "csdn": {
+      "cover_mode": "standalone",
+      "inline_supported": true,
+      "media_item_limit": null,
+      "limit_status": "not_publicly_verified",
+      "ratio_targets": {
+        "cover": {
+          "ratio": "16:9",
+          "pixels": [
+            1600,
+            900
+          ],
+          "basis": "project_target"
+        },
+        "inline": {
+          "ratio": "16:9",
+          "pixels": [
+            1600,
+            900
+          ],
+          "basis": "project_target"
+        }
+      },
+      "official_ratio_note": "官方指南确认可选文章封面，但未给出图片固定比例、大小或数量；16:9 是项目画布目标。",
+      "cover_slots_per_post": 1,
+      "platform_cover_upload_max": null,
+      "cover_max_status": "not_publicly_verified",
+      "production_policy": "content_driven",
+      "supported_roles": [
+        "cover",
+        "inline"
+      ],
+      "cover_slot_count_note": "仅代表交付形态中的一个封面展示/选择位置，不代表平台媒体总上限；同一平台如要提供封面备选稿，可在内容价值支持且交付范围明确时多做候选图。"
+    },
+    "jianshu": {
+      "cover_mode": "first_inline_image",
+      "lead_image_count": 1,
+      "inline_supported": true,
+      "media_item_limit": null,
+      "limit_status": "not_publicly_verified",
+      "ratio_targets": {
+        "lead_inline": {
+          "ratio": "16:9",
+          "pixels": [
+            1600,
+            900
+          ],
+          "basis": "project_target"
+        },
+        "inline": {
+          "ratio": "16:9",
+          "pixels": [
+            1600,
+            900
+          ],
+          "basis": "project_target"
+        }
+      },
+      "official_ratio_note": "正文首图可以作为封面，不是独立封面上传；单篇图片上限与固定比例未公开核实。",
+      "cover_slots_per_post": 1,
+      "platform_cover_upload_max": null,
+      "cover_max_status": "not_publicly_verified",
+      "production_policy": "content_driven",
+      "supported_roles": [
+        "lead_inline",
+        "inline"
+      ],
+      "cover_slot_count_note": "仅代表交付形态中的一个封面展示/选择位置，不代表平台媒体总上限；同一平台如要提供封面备选稿，可在内容价值支持且交付范围明确时多做候选图。"
+    },
+    "facebook-profile": {
+      "cover_mode": "feed_attachment",
+      "lead_image_count": 1,
+      "inline_supported": false,
+      "media_item_limit": null,
+      "limit_status": "not_publicly_verified",
+      "ratio_targets": {
+        "attachment": {
+          "ratio": "1:1",
+          "pixels": [
+            1080,
+            1080
+          ],
+          "basis": "project_target"
+        }
+      },
+      "official_ratio_note": "个人主页 Feed 图为动态附件，不是独立文章封面；自然帖图片比例与数量需账号界面核实。1:1 是项目画布目标。",
+      "cover_slots_per_post": 0,
+      "platform_cover_upload_max": 0,
+      "cover_max_status": "no_independent_cover_slot",
+      "production_policy": "content_driven",
+      "supported_roles": [
+        "attachment"
+      ],
+      "cover_slot_count_note": "仅代表交付形态中的一个封面展示/选择位置，不代表平台媒体总上限；同一平台如要提供封面备选稿，可在内容价值支持且交付范围明确时多做候选图。"
+    },
+    "facebook-page": {
+      "cover_mode": "feed_attachment",
+      "lead_image_count": 1,
+      "inline_supported": false,
+      "media_item_limit": null,
+      "limit_status": "not_publicly_verified",
+      "ratio_targets": {
+        "attachment": {
+          "ratio": "1:1",
+          "pixels": [
+            1080,
+            1080
+          ],
+          "basis": "project_target"
+        }
+      },
+      "official_ratio_note": "Page 自然帖 Feed 图为动态附件，不是独立文章封面；自然帖图片比例与数量需发布器核实，不能沿用广告规格。1:1 是项目画布目标。",
+      "cover_slots_per_post": 0,
+      "platform_cover_upload_max": 0,
+      "cover_max_status": "no_independent_cover_slot",
+      "production_policy": "content_driven",
+      "supported_roles": [
+        "attachment"
+      ],
+      "cover_slot_count_note": "仅代表交付形态中的一个封面展示/选择位置，不代表平台媒体总上限；同一平台如要提供封面备选稿，可在内容价值支持且交付范围明确时多做候选图。"
+    },
+    "reddit": {
+      "cover_mode": "community_post_attachment",
+      "lead_image_count": 1,
+      "inline_supported": false,
+      "media_item_limit": null,
+      "limit_status": "community_dependent",
+      "ratio_targets": {
+        "attachment": {
+          "ratio": "16:9",
+          "pixels": [
+            1600,
+            900
+          ],
+          "basis": "project_target"
+        }
+      },
+      "official_ratio_note": "无独立封面；是否能发图片或 gallery 由 subreddit 投稿类型决定。社区未指定时仍生成候选附件，将发布资格标记待确认；16:9 是项目画布目标。",
+      "cover_slots_per_post": 0,
+      "platform_cover_upload_max": 0,
+      "cover_max_status": "no_independent_cover_slot",
+      "production_policy": "content_driven",
+      "supported_roles": [
+        "attachment"
+      ],
+      "cover_slot_count_note": "仅代表交付形态中的一个封面展示/选择位置，不代表平台媒体总上限；同一平台如要提供封面备选稿，可在内容价值支持且交付范围明确时多做候选图。"
+    }
+  }
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "X（Twitter）中文写作"
+  short_description: "生成中文 AI 资讯、ComfyUI 单条短帖，交付本地草稿、封面图及上传交接包"
+  default_prompt: "使用 $yj-writing-x 将提供的素材整理为一条中文 X（Twitter）短帖，附封面文字与实际图片，标注待核验项，仅保存本地草稿。"

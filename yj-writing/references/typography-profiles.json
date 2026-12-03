@@ -1,0 +1,21 @@
+{
+  "schema": "yj-typography-1",
+  "purpose": "本地交付排版能力；字号是设计目标，不是平台实际显示保证",
+  "platforms": {
+    "zhihu": {"title": "平台独立标题栏，字号不可由本文稿指定", "body": "HTML 语义标题、段落、列表与局部加粗；字号由平台编辑器决定", "size_control": "platform", "bold_control": "semantic_html"},
+    "weibo": {"title": "正文首句，平台显示", "body": "纯文本空行分段；精确字号与字重放入方形图卡", "size_control": "image_only", "bold_control": "image_only"},
+    "xiaohongshu": {"title": "平台独立标题栏，平台显示", "body": "纯文本短段；精确字号与字重放入竖版图卡", "size_control": "image_only", "bold_control": "image_only"},
+    "wechat-mp": {"title": "平台独立标题栏，字号由后台决定", "body": "本地 HTML 设计目标：正文 16px、二级标题 21px、重点字重 700；上传后须重新检查", "size_control": "local_html_unverified", "bold_control": "local_html_unverified"},
+    "x": {"title": "正文首句，平台显示", "body": "普通单帖纯文本；精确字号与字重放入横向图卡", "size_control": "image_only", "bold_control": "image_only"},
+    "baijiahao": {"title": "平台独立标题栏，平台显示", "body": "当前 SAU 纯文本正文；样式仅图卡可固定", "size_control": "image_only", "bold_control": "image_only"},
+    "toutiao": {"title": "平台独立标题栏，平台显示", "body": "当前 SAU 纯文本正文；样式仅图卡可固定", "size_control": "image_only", "bold_control": "image_only"},
+    "dayuhao": {"title": "平台独立标题栏，平台显示", "body": "HTML 语义结构；字号由平台编辑器决定", "size_control": "platform", "bold_control": "semantic_html"},
+    "netease": {"title": "平台独立标题栏，平台显示", "body": "本地 Markdown 源稿；实际显示待发布入口验证", "size_control": "unverified", "bold_control": "markdown_local"},
+    "penguin": {"title": "平台独立标题栏，平台显示", "body": "本地 Markdown 源稿；实际显示待发布入口验证", "size_control": "unverified", "bold_control": "markdown_local"},
+    "csdn": {"title": "平台独立标题栏，平台显示", "body": "本地 Markdown 源稿；实际显示待发布入口验证", "size_control": "unverified", "bold_control": "markdown_local"},
+    "jianshu": {"title": "平台独立标题栏，平台显示", "body": "本地 Markdown 源稿；实际显示待发布入口验证", "size_control": "unverified", "bold_control": "markdown_local"},
+    "facebook-profile": {"title": "正文首句，平台显示", "body": "纯文本短段；精确字号与字重放入方形图卡", "size_control": "image_only", "bold_control": "image_only"},
+    "facebook-page": {"title": "正文首句，平台显示", "body": "纯文本短段；精确字号与字重放入方形图卡", "size_control": "image_only", "bold_control": "image_only"},
+    "reddit": {"title": "社区帖子标题栏，平台显示", "body": "取决于目标社区与内容类型，当前交接稿不承诺富文本字号", "size_control": "unverified", "bold_control": "unverified"}
+  }
+}

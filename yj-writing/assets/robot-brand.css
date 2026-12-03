@@ -1,0 +1,16 @@
+/* 机器人与胸标来自同一透明 PNG，按母版 1448×1086 等比缩放。 */
+.yj-robot {
+  position: absolute;
+  right: var(--yj-robot-right, 0);
+  bottom: var(--yj-robot-bottom, 0);
+  width: var(--yj-robot-size);
+  aspect-ratio: 1448 / 1086;
+  z-index: var(--yj-robot-layer, 2);
+  pointer-events: none;
+}
+.yj-robot__image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}

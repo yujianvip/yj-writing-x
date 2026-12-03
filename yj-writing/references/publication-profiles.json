@@ -1,0 +1,22 @@
+{
+  "schema": "yj-publication-profiles-1",
+  "purpose": "本地交接能力快照；平台规则仍需按当次发布界面核验",
+  "verified_at": "2026-11-03",
+  "platforms": {
+    "zhihu": {"route": "sau", "shape": "article-html", "links": "unverified"},
+    "weibo": {"route": null, "shape": "image-post", "links": "unverified"},
+    "xiaohongshu": {"route": "sau", "shape": "image-note", "links": "unverified"},
+    "wechat-mp": {"route": null, "shape": "article-html-local", "links": "unverified"},
+    "x": {"route": null, "shape": "single-post", "links": "unverified"},
+    "baijiahao": {"route": "sau", "shape": "plain-text-plus-cover", "links": "unverified"},
+    "toutiao": {"route": "sau", "shape": "plain-text-plus-cover", "links": "unverified"},
+    "dayuhao": {"route": "sau", "shape": "article-html", "links": "unverified"},
+    "netease": {"route": null, "shape": "markdown-local", "links": "unverified"},
+    "penguin": {"route": null, "shape": "markdown-local", "links": "unverified"},
+    "csdn": {"route": null, "shape": "markdown-local", "links": "unverified"},
+    "jianshu": {"route": null, "shape": "markdown-local", "links": "unverified"},
+    "facebook-profile": {"route": "sau", "shape": "image-post", "links": "unverified"},
+    "facebook-page": {"route": "sau", "shape": "image-post", "links": "unverified"},
+    "reddit": {"route": null, "shape": "community-dependent", "links": "unverified"}
+  }
+}

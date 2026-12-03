@@ -1,0 +1,21 @@
+{
+  "schema": "yj-writing-profiles-1",
+  "purpose": "编辑策略，不代表平台硬限制",
+  "platforms": {
+    "zhihu": {"mode": "dedicated", "skill": "yj-writing-zhihu", "layout": "article-rich", "image_ratio": "16:9", "title_role": "standalone", "format": "article", "body_editor_min_chars": 600},
+    "weibo": {"mode": "dedicated", "skill": "yj-writing-weibo", "layout": "short-plain", "image_ratio": "1:1", "title_role": "opening", "format": "post", "body_editor_min_chars": 150},
+    "xiaohongshu": {"mode": "dedicated", "skill": "yj-writing-xiaohongshu", "layout": "note-plain", "image_ratio": "3:4", "title_role": "standalone", "format": "post", "body_editor_min_chars": 300},
+    "wechat-mp": {"mode": "dedicated", "skill": "yj-writing-wechat-mp", "layout": "article-rich", "image_ratio": "16:9", "title_role": "standalone", "format": "article", "body_editor_min_chars": 800},
+    "x": {"mode": "dedicated", "skill": "yj-writing-x", "layout": "short-plain", "image_ratio": "16:9", "title_role": "opening", "format": "post", "body_editor_min_chars": 0, "length_check": "twitter-text weighted length"},
+    "baijiahao": {"mode": "shared", "layout": "article-plain", "image_ratio": "16:9", "title_role": "standalone", "format": "article", "title_editor_target": "18–32 汉字", "body_editor_target": "资讯 800–1400 字；用途 1000–1800 字", "body_editor_min_chars": 800, "image_placement": "封面上传；卖点图单独登记段落，当前 SAU 不插正文图"},
+    "toutiao": {"mode": "shared", "layout": "article-plain", "image_ratio": "16:9", "title_role": "standalone", "format": "article", "title_editor_target": "18–28 汉字", "body_editor_target": "资讯 800–1400 字；用途 1000–1800 字", "body_editor_min_chars": 800, "image_placement": "封面上传；卖点图单独登记段落，当前 SAU 不插正文图"},
+    "dayuhao": {"mode": "shared", "layout": "article-rich", "image_ratio": "16:9", "title_role": "standalone", "format": "article", "title_editor_target": "依事实与本机加权限制", "body_editor_target": "资讯 600–1200 字；用途 1000–1800 字", "body_editor_min_chars": 600, "image_placement": "正文 HTML 按段插图"},
+    "netease": {"mode": "shared", "layout": "article-markdown", "image_ratio": "16:9", "title_role": "standalone", "format": "article", "title_editor_target": "18–32 汉字", "body_editor_target": "资讯 600–1200 字；用途 1000–1800 字", "body_editor_min_chars": 600, "image_placement": "卖点图单独登记段落；本地 Markdown"},
+    "penguin": {"mode": "shared", "layout": "article-markdown", "image_ratio": "16:9", "title_role": "standalone", "format": "article", "title_editor_target": "依事实", "body_editor_target": "按资讯、用途、教程证据量决定", "body_editor_min_chars": 600, "image_placement": "卖点图单独登记段落；本地 Markdown"},
+    "csdn": {"mode": "shared", "layout": "article-markdown", "image_ratio": "16:9", "title_role": "standalone", "format": "article", "title_editor_target": "18–36 汉字", "body_editor_target": "资讯 800–1500 字；用途 1000–2200 字", "body_editor_min_chars": 800, "image_placement": "卖点图单独登记段落；本地 Markdown"},
+    "jianshu": {"mode": "shared", "layout": "article-markdown", "image_ratio": "16:9", "title_role": "standalone", "format": "article", "title_editor_target": "依事实", "body_editor_target": "资讯 800–1400 字；用途 1000–2000 字", "body_editor_min_chars": 800, "image_placement": "卖点图单独登记段落；本地 Markdown"},
+    "facebook-profile": {"mode": "shared", "layout": "short-plain", "image_ratio": "1:1", "title_role": "opening", "format": "post", "title_editor_target": "开头约 15–40 汉字", "body_editor_target": "资讯 200–450 字；用途 350–700 字", "body_editor_min_chars": 200, "image_placement": "有序附图，首图兼视觉封面"},
+    "facebook-page": {"mode": "shared", "layout": "short-plain", "image_ratio": "1:1", "title_role": "opening", "format": "post", "title_editor_target": "开头约 15–40 汉字", "body_editor_target": "资讯 200–450 字；用途 350–700 字", "body_editor_min_chars": 200, "image_placement": "有序附图，首图兼视觉封面"},
+    "reddit": {"mode": "shared", "layout": "community-dependent", "image_ratio": "16:9", "title_role": "standalone", "format": "post", "title_editor_target": "按目标社区与问题定", "body_editor_target": "按目标社区与证据量定，普通讨论草稿约 300–700 中文字符", "body_editor_min_chars": 300, "image_placement": "社区和 Postiz 内容形态核验后决定，当前仅单图分支已验证"}
+  }
+}
